@@ -45,9 +45,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 22 ms (beats 9.31%)  
+**Runtime:** 28 ms (beats 6.87%)  
 **Memory:** 49.8 MB (beats 21.22%)  
-**Submitted:** 2026-12-10T05:43:58.593Z  
+**Submitted:** 2026-12-10T05:45:46.536Z  
 
 ```java
 class Solution {
@@ -89,13 +89,13 @@ class Solution {
             map.get(sb.toString()).add(strs[i]);
 
         }
-       List<List<String>> res = new ArrayList<>();
-        for (Map.Entry<String, List<String>> e : map.entrySet()){
-            String key = e.getKey();
-            List<String> list = e.getValue();
-            res.add(list);
-        }
-        return res;
+    //    List<List<String>> res = new ArrayList<>();
+    //     for (Map.Entry<String, List<String>> e : map.entrySet()){
+    //         String key = e.getKey();
+    //         List<String> list = e.getValue();
+    //         res.add(list);
+    //     }
+        return new ArrayList(map.values());
     }
 }
 ```
