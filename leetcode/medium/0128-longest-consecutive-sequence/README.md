@@ -10,6 +10,8 @@ You must write an algorithm that runs in `O(n)` time.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -45,31 +47,30 @@ Output: 3
 ## Solution
 
 **Language:** Java  
-**Runtime:** 30 ms (beats 73.76%)  
-**Memory:** 95.7 MB (beats 27.32%)  
-**Submitted:** 2026-09-20T12:45:36.479Z  
+**Runtime:** 31 ms (beats 73.97%)  
+**Memory:** 95 MB (beats 55.47%)  
+**Submitted:** 2026-12-10T06:32:19.771Z  
 
 ```java
 class Solution {
     public int longestConsecutive(int[] nums) {
-        int n = nums.length;
-        HashSet<Integer> s = new HashSet<>();
-        for (int i = 0; i < n; i++) {
-            s.add(nums[i]);
+        HashSet<Integer> set = new HashSet<>();
+        for(int i = 0 ;i<nums.length;i++){
+            set.add(nums[i]);
         }
-        int maxLength = 0;
-        for (int num : s) {
-            if (!s.contains(num - 1)) {
-                int currLength = 1;
-                int temp = num;
-                while (s.contains(temp + 1)) {
-                    temp++;
-                    currLength++;
-                }
-                maxLength = Math.max(currLength, maxLength);
+        int ans = 0;
+        for(int m : set){
+            int t = m;
+            if(!set.contains(t-1)){
+            int s = 1;
+            while(set.contains(t + 1)){
+                s++;
+                t++;
+            }
+            ans = Math.max(ans,s);
             }
         }
-        return maxLength;
+        return ans;
     }
 }
 ```
