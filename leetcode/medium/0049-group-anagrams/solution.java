@@ -37,12 +37,12 @@ class Solution {
             map.get(sb.toString()).add(strs[i]);
 
         }
-       List<List<String>> res = new ArrayList<>();
-        for (Map.Entry<String, List<String>> e : map.entrySet()){
-            String key = e.getKey();
-            List<String> list = e.getValue();
-            res.add(list);
-        }
-        return res;
+    //    List<List<String>> res = new ArrayList<>();
+    //     for (Map.Entry<String, List<String>> e : map.entrySet()){
+    //         String key = e.getKey();
+    //         List<String> list = e.getValue();
+    //         res.add(list);
+    //     }
+        return new ArrayList(map.values());
     }
 }
