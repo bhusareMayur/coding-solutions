@@ -8,6 +8,8 @@ Given an integer array `nums` and an integer `k`, return  *the*  `k`  *most freq
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  nums = [1,1,1,2,2,3], k = 2
@@ -42,9 +44,9 @@ Given an integer array `nums` and an integer `k`, return  *the*  `k`  *most freq
 ## Solution
 
 **Language:** Java  
-**Runtime:** 45 ms (beats 5.05%)  
-**Memory:** 47.7 MB (beats 48.37%)  
-**Submitted:** 2026-07-08T08:19:50.303Z  
+**Runtime:** 47 ms (beats 5.08%)  
+**Memory:** 46.7 MB (beats 96.72%)  
+**Submitted:** 2026-12-10T06:06:49.014Z  
 
 ```java
 class Solution {
